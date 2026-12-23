@@ -1,0 +1,18 @@
+{
+  "name": "sportouch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sportouch — Tunisian sports equipment marketplace (portfolio project)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "db:push": "npm --prefix server run db:push",
+    "db:seed": "npm --prefix server run db:seed",
+    "db:generate": "npm --prefix server run db:generate",
+    "test:server": "npm --prefix server test",
+    "build:client": "npm --prefix client run build",
+    "postinstall": "prisma generate"
+  }
+  
+}

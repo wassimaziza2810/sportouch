@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment
+.env
+server/.env
+client/.env
+*.local
+
+# Build & logs
+client/dist/
+logs/
+*.log
+
+# Local uploads (keep directory structure)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,234 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    font-family: 'Inter Variable', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: #f6efe2;
+    background-image:
+      radial-gradient(circle at 8% -4%, rgba(238, 106, 28, 0.1), transparent 32%),
+      radial-gradient(circle at 96% 6%, rgba(22, 97, 64, 0.08), transparent 30%);
+    background-repeat: no-repeat;
+    color: #17150f;
+  }
+
+  ::selection {
+    background: #ee6a1c;
+    color: #17150f;
+  }
+
+  :focus-visible {
+    outline: 2px solid #ee6a1c;
+    outline-offset: 3px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-display {
+  font-family: 'Fraunces Variable', 'Fraunces', Georgia, serif;
+  letter-spacing: -0.025em;
+}
+
+.input-field {
+  @apply w-full rounded-xl border border-ink-950/15 bg-cream-50/80 px-3.5 py-2.5 text-sm text-ink-950 placeholder:text-ink-400 transition focus:border-solar-500 focus:outline-none focus:ring-2 focus:ring-solar-500/20;
+}
+
+.label-text {
+  @apply mb-1.5 block text-xs font-semibold uppercase tracking-wide text-ink-600;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-solar-500 px-4 py-2.5 text-sm font-semibold text-ink-950 shadow-sm transition duration-200 hover:bg-ink-950 hover:text-cream-50 active:scale-[0.97] focus:outline-none focus:ring-2 focus:ring-solar-500/40 disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-ink-950/20 bg-transparent px-4 py-2.5 text-sm font-semibold text-ink-900 transition duration-200 hover:border-ink-950 hover:bg-ink-950 hover:text-cream-50 active:scale-[0.97] focus:outline-none focus:ring-2 focus:ring-ink-950/20 disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+.btn-danger {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-rose-600 px-4 py-2.5 text-sm font-semibold text-white transition duration-200 hover:bg-rose-700 active:scale-[0.97] focus:outline-none focus:ring-2 focus:ring-rose-500/40 disabled:cursor-not-allowed disabled:opacity-60;
+}
+
+.card {
+  @apply rounded-2xl border border-ink-950/10 bg-cream-50/85 shadow-card;
+}
+
+.eyebrow {
+  @apply inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-ink-500;
+}
+
+/* Skip link: visible on keyboard focus, jumps straight to the shop */
+.skip-link {
+  position: fixed;
+  top: 0.75rem;
+  left: 1rem;
+  z-index: 60;
+  border-radius: 9999px;
+  background: #17150f;
+  color: #fcf8f0;
+  padding: 0.7rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  transform: translateY(-160%);
+  transition: transform 180ms ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+/* Interactive cards: hover lift on pointer devices and tap feedback on touch */
+.card-interactive {
+  transition:
+    transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 220ms ease,
+    border-color 220ms ease;
+}
+
+@media (hover: hover) {
+  .card-interactive:hover {
+    transform: translateY(-3px);
+    border-color: rgba(238, 106, 28, 0.5);
+    box-shadow: 0 18px 40px -24px rgba(23, 21, 15, 0.35);
+  }
+}
+
+.card-interactive:active {
+  transform: translateY(0) scale(0.99);
+}
+
+/* Horizontal galleries keep native touch/mouse scrolling */
+.gallery-scroll {
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(23, 21, 15, 0.25) transparent;
+}
+
+/* Page enter transition */
+@keyframes sport-page-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page-enter {
+  animation: sport-page-in 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes sport-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.hero-3d-enter {
+  animation: sport-fade-in 500ms ease both;
+}
+
+/* Letter-by-letter headline reveal */
+@keyframes sport-letter-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.42em) rotate(2deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+.hero-letter {
+  display: inline-block;
+  animation: sport-letter-in 720ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Scroll reveal (IntersectionObserver toggles .is-visible) */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 500ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Feedback ring used by the add-to-cart animation */
+@keyframes sport-pulse-ring {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
+
+.hero-pulse-ring {
+  animation: sport-pulse-ring 2.4s ease-out infinite;
+}
+
+/* Respect prefers-reduced-motion everywhere */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .card-interactive:hover,
+  .card-interactive:active {
+    transform: none;
+  }
+
+  .page-enter,
+  .hero-3d-enter,
+  .hero-letter,
+  .hero-pulse-ring {
+    animation: none;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Arabic language: use Cairo and right-to-left friendly adjustments */
+html.lang-ar body {
+  font-family: 'Cairo', 'Segoe UI', Tahoma, sans-serif;
+}
+
+html.lang-ar .font-display {
+  font-family: 'Cairo', 'Fraunces Variable', Georgia, serif;
+  letter-spacing: 0;
+}

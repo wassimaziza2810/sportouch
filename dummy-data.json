@@ -1,0 +1,1053 @@
+{
+  "plans": [
+    {
+      "id": "basic",
+      "monthlyTnd": 0,
+      "productLimit": 15,
+      "feeRate": 0.05
+    },
+    {
+      "id": "silver",
+      "monthlyTnd": 29,
+      "productLimit": 100,
+      "feeRate": 0.03
+    },
+    {
+      "id": "gold",
+      "monthlyTnd": 79,
+      "productLimit": null,
+      "feeRate": 0.015
+    }
+  ],
+  "sports": [
+    "football",
+    "basketball",
+    "tennis",
+    "running",
+    "fitness",
+    "swimming",
+    "cycling",
+    "combat"
+  ],
+  "users": [
+    {
+      "id": "admin",
+      "role": "admin",
+      "name": "Admin Démo",
+      "email": "admin@example.com",
+      "phone": "00000000",
+      "password": "Demo1234!",
+      "status": "active"
+    },
+    {
+      "id": "buyer1",
+      "role": "buyer",
+      "name": "Acheteur Un",
+      "email": "buyer1@example.com",
+      "phone": "00000000",
+      "password": "Demo1234!",
+      "status": "active"
+    },
+    {
+      "id": "buyer2",
+      "role": "buyer",
+      "name": "Acheteuse Deux",
+      "email": "buyer2@example.com",
+      "phone": "00000000",
+      "password": "Demo1234!",
+      "status": "active"
+    },
+    {
+      "id": "buyer3",
+      "role": "buyer",
+      "name": "Acheteur Trois",
+      "email": "buyer3@example.com",
+      "phone": "00000000",
+      "password": "Demo1234!",
+      "status": "active"
+    },
+    {
+      "id": "s1",
+      "role": "seller",
+      "name": "Vendeur Atlas",
+      "email": "s1@example.com",
+      "phone": "00000000",
+      "password": "Demo1234!",
+      "status": "active"
+    },
+    {
+      "id": "s2",
+      "role": "seller",
+      "name": "Vendeur Vague",
+      "email": "s2@example.com",
+      "phone": "00000000",
+      "password": "Demo1234!",
+      "status": "active"
+    },
+    {
+      "id": "s3",
+      "role": "seller",
+      "name": "Vendeur Ring",
+      "email": "s3@example.com",
+      "phone": "00000000",
+      "password": "Demo1234!",
+      "status": "active"
+    },
+    {
+      "id": "s4",
+      "role": "seller",
+      "name": "Particulier Un",
+      "email": "s4@example.com",
+      "phone": "00000000",
+      "password": "Demo1234!",
+      "status": "active"
+    },
+    {
+      "id": "s5",
+      "role": "seller",
+      "name": "Particulier Deux",
+      "email": "s5@example.com",
+      "phone": "00000000",
+      "password": "Demo1234!",
+      "status": "suspended"
+    }
+  ],
+  "sellers": [
+    {
+      "userId": "s1",
+      "type": "business",
+      "shopName": "Atlas Sport",
+      "plan": "gold",
+      "approval": "approved",
+      "rne": "DEMO-RNE-s1",
+      "logo": "https://placehold.co/200?text=Atlas%20Sport",
+      "slogan": "Boutique de démonstration",
+      "description": "Boutique fictive Atlas Sport."
+    },
+    {
+      "userId": "s2",
+      "type": "business",
+      "shopName": "Vague Bleue",
+      "plan": "silver",
+      "approval": "approved",
+      "rne": "DEMO-RNE-s2",
+      "logo": "https://placehold.co/200?text=Vague%20Bleue",
+      "slogan": "Boutique de démonstration",
+      "description": "Boutique fictive Vague Bleue."
+    },
+    {
+      "userId": "s3",
+      "type": "business",
+      "shopName": "Coin du Ring",
+      "plan": "basic",
+      "approval": "approved",
+      "rne": "DEMO-RNE-s3",
+      "logo": "https://placehold.co/200?text=Coin%20du%20Ring",
+      "slogan": "Boutique de démonstration",
+      "description": "Boutique fictive Coin du Ring."
+    },
+    {
+      "userId": "s4",
+      "type": "individual",
+      "shopName": "Seconde Mi-temps",
+      "plan": "basic",
+      "approval": "approved",
+      "rne": null,
+      "logo": "https://placehold.co/200?text=Seconde%20Mi-temps",
+      "slogan": "Boutique de démonstration",
+      "description": "Boutique fictive Seconde Mi-temps."
+    },
+    {
+      "userId": "s5",
+      "type": "individual",
+      "shopName": "Vélo Malin",
+      "plan": "basic",
+      "approval": "approved",
+      "rne": null,
+      "logo": "https://placehold.co/200?text=V%C3%A9lo%20Malin",
+      "slogan": "Boutique de démonstration",
+      "description": "Boutique fictive Vélo Malin."
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "sellerId": "s1",
+      "title": "Ballon de football taille 5",
+      "sport": "football",
+      "category": "ballons",
+      "priceTnd": 45,
+      "discountPct": 0,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Ballon de football taille 5. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p1-v1",
+          "label": "5",
+          "stock": 20
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Ballon%20de%20football%20taille%205"
+      ]
+    },
+    {
+      "id": "p2",
+      "sellerId": "s1",
+      "title": "Chaussures à crampons",
+      "sport": "football",
+      "category": "chaussures",
+      "priceTnd": 159,
+      "discountPct": 15,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Chaussures à crampons. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p2-v1",
+          "label": "40",
+          "stock": 4
+        },
+        {
+          "id": "p2-v2",
+          "label": "42",
+          "stock": 4
+        },
+        {
+          "id": "p2-v3",
+          "label": "44",
+          "stock": 4
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Chaussures%20%C3%A0%20crampons"
+      ]
+    },
+    {
+      "id": "p3",
+      "sellerId": "s1",
+      "title": "Gants de gardien",
+      "sport": "football",
+      "category": "accessoires",
+      "priceTnd": 55,
+      "discountPct": 0,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Gants de gardien. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p3-v1",
+          "label": "8",
+          "stock": 6
+        },
+        {
+          "id": "p3-v2",
+          "label": "9",
+          "stock": 6
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Gants%20de%20gardien"
+      ]
+    },
+    {
+      "id": "p4",
+      "sellerId": "s1",
+      "title": "Maillot d'entraînement",
+      "sport": "football",
+      "category": "vêtements",
+      "priceTnd": 39,
+      "discountPct": 10,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Maillot d'entraînement. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p4-v1",
+          "label": "S",
+          "stock": 10
+        },
+        {
+          "id": "p4-v2",
+          "label": "M",
+          "stock": 10
+        },
+        {
+          "id": "p4-v3",
+          "label": "L",
+          "stock": 10
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Maillot%20d'entra%C3%AEnement"
+      ]
+    },
+    {
+      "id": "p5",
+      "sellerId": "s1",
+      "title": "Ballon de basketball taille 7",
+      "sport": "basketball",
+      "category": "ballons",
+      "priceTnd": 65,
+      "discountPct": 0,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Ballon de basketball taille 7. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p5-v1",
+          "label": "7",
+          "stock": 12
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Ballon%20de%20basketball%20taille%207"
+      ]
+    },
+    {
+      "id": "p6",
+      "sellerId": "s1",
+      "title": "Panier mural",
+      "sport": "basketball",
+      "category": "équipement",
+      "priceTnd": 189,
+      "discountPct": 20,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Panier mural. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p6-v1",
+          "label": "Unique",
+          "stock": 3
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Panier%20mural"
+      ]
+    },
+    {
+      "id": "p7",
+      "sellerId": "s1",
+      "title": "Raquette de tennis",
+      "sport": "tennis",
+      "category": "raquettes",
+      "priceTnd": 220,
+      "discountPct": 0,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Raquette de tennis. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p7-v1",
+          "label": "Grip 2",
+          "stock": 5
+        },
+        {
+          "id": "p7-v2",
+          "label": "Grip 3",
+          "stock": 5
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Raquette%20de%20tennis"
+      ]
+    },
+    {
+      "id": "p8",
+      "sellerId": "s1",
+      "title": "Balles de tennis (tube de 3)",
+      "sport": "tennis",
+      "category": "ballons",
+      "priceTnd": 18,
+      "discountPct": 0,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Balles de tennis (tube de 3). Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p8-v1",
+          "label": "Unique",
+          "stock": 40
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Balles%20de%20tennis%20(tube%20de%203)"
+      ]
+    },
+    {
+      "id": "p9",
+      "sellerId": "s1",
+      "title": "Chaussures de running",
+      "sport": "running",
+      "category": "chaussures",
+      "priceTnd": 179,
+      "discountPct": 25,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Chaussures de running. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p9-v1",
+          "label": "39",
+          "stock": 5
+        },
+        {
+          "id": "p9-v2",
+          "label": "41",
+          "stock": 5
+        },
+        {
+          "id": "p9-v3",
+          "label": "43",
+          "stock": 5
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Chaussures%20de%20running"
+      ]
+    },
+    {
+      "id": "p10",
+      "sellerId": "s1",
+      "title": "Montre chronomètre",
+      "sport": "running",
+      "category": "accessoires",
+      "priceTnd": 89,
+      "discountPct": 0,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Montre chronomètre. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p10-v1",
+          "label": "Unique",
+          "stock": 7
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Montre%20chronom%C3%A8tre"
+      ]
+    },
+    {
+      "id": "p11",
+      "sellerId": "s2",
+      "title": "Lunettes de natation",
+      "sport": "swimming",
+      "category": "accessoires",
+      "priceTnd": 28,
+      "discountPct": 0,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Lunettes de natation. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p11-v1",
+          "label": "Unique",
+          "stock": 25
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Lunettes%20de%20natation"
+      ]
+    },
+    {
+      "id": "p12",
+      "sellerId": "s2",
+      "title": "Bonnet de bain",
+      "sport": "swimming",
+      "category": "accessoires",
+      "priceTnd": 12,
+      "discountPct": 0,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Bonnet de bain. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p12-v1",
+          "label": "Unique",
+          "stock": 50
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Bonnet%20de%20bain"
+      ]
+    },
+    {
+      "id": "p13",
+      "sellerId": "s2",
+      "title": "Maillot de bain sport",
+      "sport": "swimming",
+      "category": "vêtements",
+      "priceTnd": 59,
+      "discountPct": 10,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Maillot de bain sport. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p13-v1",
+          "label": "S",
+          "stock": 8
+        },
+        {
+          "id": "p13-v2",
+          "label": "M",
+          "stock": 8
+        },
+        {
+          "id": "p13-v3",
+          "label": "L",
+          "stock": 8
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Maillot%20de%20bain%20sport"
+      ]
+    },
+    {
+      "id": "p14",
+      "sellerId": "s2",
+      "title": "Palmes courtes",
+      "sport": "swimming",
+      "category": "équipement",
+      "priceTnd": 75,
+      "discountPct": 0,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Palmes courtes. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p14-v1",
+          "label": "38-40",
+          "stock": 6
+        },
+        {
+          "id": "p14-v2",
+          "label": "41-43",
+          "stock": 6
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Palmes%20courtes"
+      ]
+    },
+    {
+      "id": "p15",
+      "sellerId": "s2",
+      "title": "Tapis de yoga",
+      "sport": "fitness",
+      "category": "équipement",
+      "priceTnd": 48,
+      "discountPct": 0,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Tapis de yoga. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p15-v1",
+          "label": "Unique",
+          "stock": 15
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Tapis%20de%20yoga"
+      ]
+    },
+    {
+      "id": "p16",
+      "sellerId": "s2",
+      "title": "Haltères 2 x 5 kg",
+      "sport": "fitness",
+      "category": "équipement",
+      "priceTnd": 95,
+      "discountPct": 15,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Haltères 2 x 5 kg. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p16-v1",
+          "label": "Unique",
+          "stock": 9
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Halt%C3%A8res%202%20x%205%20kg"
+      ]
+    },
+    {
+      "id": "p17",
+      "sellerId": "s2",
+      "title": "Corde à sauter",
+      "sport": "fitness",
+      "category": "accessoires",
+      "priceTnd": 16,
+      "discountPct": 0,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Corde à sauter. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p17-v1",
+          "label": "Unique",
+          "stock": 30
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Corde%20%C3%A0%20sauter"
+      ]
+    },
+    {
+      "id": "p18",
+      "sellerId": "s3",
+      "title": "Gants de boxe",
+      "sport": "combat",
+      "category": "accessoires",
+      "priceTnd": 99,
+      "discountPct": 0,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Gants de boxe. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p18-v1",
+          "label": "10 oz",
+          "stock": 7
+        },
+        {
+          "id": "p18-v2",
+          "label": "12 oz",
+          "stock": 7
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Gants%20de%20boxe"
+      ]
+    },
+    {
+      "id": "p19",
+      "sellerId": "s3",
+      "title": "Sac de frappe",
+      "sport": "combat",
+      "category": "équipement",
+      "priceTnd": 240,
+      "discountPct": 10,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Sac de frappe. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p19-v1",
+          "label": "Unique",
+          "stock": 1
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Sac%20de%20frappe"
+      ]
+    },
+    {
+      "id": "p20",
+      "sellerId": "s3",
+      "title": "Kimono de judo",
+      "sport": "combat",
+      "category": "vêtements",
+      "priceTnd": 110,
+      "discountPct": 0,
+      "condition": "new",
+      "approval": "approved",
+      "description": "Kimono de judo. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p20-v1",
+          "label": "150 cm",
+          "stock": 4
+        },
+        {
+          "id": "p20-v2",
+          "label": "170 cm",
+          "stock": 4
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Kimono%20de%20judo"
+      ]
+    },
+    {
+      "id": "p21",
+      "sellerId": "s3",
+      "title": "Protège-dents",
+      "sport": "combat",
+      "category": "accessoires",
+      "priceTnd": 14,
+      "discountPct": 0,
+      "condition": "new",
+      "approval": "pending",
+      "description": "Protège-dents. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p21-v1",
+          "label": "Unique",
+          "stock": 35
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Prot%C3%A8ge-dents"
+      ]
+    },
+    {
+      "id": "p22",
+      "sellerId": "s4",
+      "title": "Raquette d'occasion",
+      "sport": "tennis",
+      "category": "raquettes",
+      "priceTnd": 80,
+      "discountPct": 0,
+      "condition": "used",
+      "approval": "approved",
+      "description": "Raquette d'occasion. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p22-v1",
+          "label": "Grip 3",
+          "stock": 1
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Raquette%20d'occasion"
+      ]
+    },
+    {
+      "id": "p23",
+      "sellerId": "s4",
+      "title": "Crampons d'occasion",
+      "sport": "football",
+      "category": "chaussures",
+      "priceTnd": 50,
+      "discountPct": 0,
+      "condition": "used",
+      "approval": "approved",
+      "description": "Crampons d'occasion. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p23-v1",
+          "label": "42",
+          "stock": 1
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Crampons%20d'occasion"
+      ]
+    },
+    {
+      "id": "p24",
+      "sellerId": "s5",
+      "title": "Vélo de route d'occasion",
+      "sport": "cycling",
+      "category": "équipement",
+      "priceTnd": 650,
+      "discountPct": 0,
+      "condition": "used",
+      "approval": "approved",
+      "description": "Vélo de route d'occasion. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p24-v1",
+          "label": "54 cm",
+          "stock": 1
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=V%C3%A9lo%20de%20route%20d'occasion"
+      ]
+    },
+    {
+      "id": "p25",
+      "sellerId": "s5",
+      "title": "Casque vélo d'occasion",
+      "sport": "cycling",
+      "category": "accessoires",
+      "priceTnd": 40,
+      "discountPct": 0,
+      "condition": "used",
+      "approval": "approved",
+      "description": "Casque vélo d'occasion. Produit fictif pour la démonstration.",
+      "variants": [
+        {
+          "id": "p25-v1",
+          "label": "M",
+          "stock": 1
+        }
+      ],
+      "images": [
+        "https://placehold.co/600x600?text=Casque%20v%C3%A9lo%20d'occasion"
+      ]
+    }
+  ],
+  "orders": [
+    {
+      "id": "o1",
+      "buyerId": "buyer1",
+      "sellerId": "s1",
+      "status": "completed",
+      "paymentMethod": "cod",
+      "paymentStatus": "paid",
+      "createdAt": "2026-11-22T15:36:04.625Z",
+      "deliveredAt": "2026-11-24T15:36:04.628Z",
+      "deliveryFeeTnd": 8,
+      "address": {
+        "governorate": "Tunis",
+        "city": "Ville démo",
+        "street": "Rue fictive 1"
+      },
+      "items": [
+        {
+          "variantId": "p1-v1",
+          "quantity": 3,
+          "feeRate": 0.015,
+          "pricePaidTnd": 45
+        }
+      ]
+    },
+    {
+      "id": "o2",
+      "buyerId": "buyer2",
+      "sellerId": "s1",
+      "status": "completed",
+      "paymentMethod": "online_demo",
+      "paymentStatus": "paid",
+      "createdAt": "2026-11-27T15:36:04.628Z",
+      "deliveredAt": "2026-11-29T15:36:04.628Z",
+      "deliveryFeeTnd": 8,
+      "address": {
+        "governorate": "Tunis",
+        "city": "Ville démo",
+        "street": "Rue fictive 1"
+      },
+      "items": [
+        {
+          "variantId": "p1-v1",
+          "quantity": 2,
+          "feeRate": 0.015,
+          "pricePaidTnd": 45
+        }
+      ]
+    },
+    {
+      "id": "o3",
+      "buyerId": "buyer3",
+      "sellerId": "s1",
+      "status": "completed",
+      "paymentMethod": "cod",
+      "paymentStatus": "paid",
+      "createdAt": "2026-11-30T15:36:04.628Z",
+      "deliveredAt": "2026-12-02T15:36:04.628Z",
+      "deliveryFeeTnd": 8,
+      "address": {
+        "governorate": "Tunis",
+        "city": "Ville démo",
+        "street": "Rue fictive 1"
+      },
+      "items": [
+        {
+          "variantId": "p9-v1",
+          "quantity": 1,
+          "feeRate": 0.015,
+          "pricePaidTnd": 134.25
+        }
+      ]
+    },
+    {
+      "id": "o4",
+      "buyerId": "buyer1",
+      "sellerId": "s2",
+      "status": "completed",
+      "paymentMethod": "cod",
+      "paymentStatus": "paid",
+      "createdAt": "2026-12-02T15:36:04.628Z",
+      "deliveredAt": "2026-12-04T15:36:04.628Z",
+      "deliveryFeeTnd": 8,
+      "address": {
+        "governorate": "Tunis",
+        "city": "Ville démo",
+        "street": "Rue fictive 1"
+      },
+      "items": [
+        {
+          "variantId": "p11-v1",
+          "quantity": 4,
+          "feeRate": 0.03,
+          "pricePaidTnd": 28
+        }
+      ]
+    },
+    {
+      "id": "o5",
+      "buyerId": "buyer2",
+      "sellerId": "s3",
+      "status": "delivered",
+      "paymentMethod": "online_demo",
+      "paymentStatus": "paid",
+      "createdAt": "2026-12-19T15:36:04.628Z",
+      "deliveredAt": "2026-12-21T15:36:04.628Z",
+      "deliveryFeeTnd": 8,
+      "address": {
+        "governorate": "Tunis",
+        "city": "Ville démo",
+        "street": "Rue fictive 1"
+      },
+      "items": [
+        {
+          "variantId": "p18-v1",
+          "quantity": 1,
+          "feeRate": 0.05,
+          "pricePaidTnd": 99
+        }
+      ]
+    },
+    {
+      "id": "o6",
+      "buyerId": "buyer3",
+      "sellerId": "s2",
+      "status": "shipped",
+      "paymentMethod": "cod",
+      "paymentStatus": "pending",
+      "createdAt": "2026-12-20T15:36:04.628Z",
+      "deliveredAt": null,
+      "deliveryFeeTnd": 8,
+      "address": {
+        "governorate": "Tunis",
+        "city": "Ville démo",
+        "street": "Rue fictive 1"
+      },
+      "items": [
+        {
+          "variantId": "p15-v1",
+          "quantity": 2,
+          "feeRate": 0.03,
+          "pricePaidTnd": 48
+        }
+      ]
+    },
+    {
+      "id": "o7",
+      "buyerId": "buyer1",
+      "sellerId": "s1",
+      "status": "confirmed",
+      "paymentMethod": "cod",
+      "paymentStatus": "pending",
+      "createdAt": "2026-12-21T15:36:04.628Z",
+      "deliveredAt": null,
+      "deliveryFeeTnd": 8,
+      "address": {
+        "governorate": "Tunis",
+        "city": "Ville démo",
+        "street": "Rue fictive 1"
+      },
+      "items": [
+        {
+          "variantId": "p5-v1",
+          "quantity": 1,
+          "feeRate": 0.015,
+          "pricePaidTnd": 65
+        }
+      ]
+    },
+    {
+      "id": "o8",
+      "buyerId": "buyer2",
+      "sellerId": "s1",
+      "status": "placed",
+      "paymentMethod": "online_demo",
+      "paymentStatus": "paid",
+      "createdAt": "2026-12-22T15:36:04.628Z",
+      "deliveredAt": null,
+      "deliveryFeeTnd": 8,
+      "address": {
+        "governorate": "Tunis",
+        "city": "Ville démo",
+        "street": "Rue fictive 1"
+      },
+      "items": [
+        {
+          "variantId": "p7-v1",
+          "quantity": 1,
+          "feeRate": 0.015,
+          "pricePaidTnd": 220
+        }
+      ]
+    },
+    {
+      "id": "o9",
+      "buyerId": "buyer3",
+      "sellerId": "s2",
+      "status": "cancelled",
+      "paymentMethod": "online_demo",
+      "paymentStatus": "refunded",
+      "createdAt": "2026-12-12T15:36:04.628Z",
+      "deliveredAt": null,
+      "deliveryFeeTnd": 8,
+      "address": {
+        "governorate": "Tunis",
+        "city": "Ville démo",
+        "street": "Rue fictive 1"
+      },
+      "items": [
+        {
+          "variantId": "p16-v1",
+          "quantity": 1,
+          "feeRate": 0.03,
+          "pricePaidTnd": 80.75
+        }
+      ]
+    },
+    {
+      "id": "o10",
+      "buyerId": "buyer1",
+      "sellerId": "s1",
+      "status": "refused",
+      "paymentMethod": "cod",
+      "paymentStatus": "failed",
+      "createdAt": "2026-12-14T15:36:04.628Z",
+      "deliveredAt": null,
+      "deliveryFeeTnd": 8,
+      "address": {
+        "governorate": "Tunis",
+        "city": "Ville démo",
+        "street": "Rue fictive 1"
+      },
+      "items": [
+        {
+          "variantId": "p2-v1",
+          "quantity": 1,
+          "feeRate": 0.015,
+          "pricePaidTnd": 135.15
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "orderId": "o1",
+      "rating": 5,
+      "comment": "Très bon ballon."
+    },
+    {
+      "orderId": "o2",
+      "rating": 4,
+      "comment": "Conforme."
+    },
+    {
+      "orderId": "o3",
+      "rating": 5,
+      "comment": "Confortables."
+    },
+    {
+      "orderId": "o4",
+      "rating": 3,
+      "comment": "Correct."
+    }
+  ]
+}
